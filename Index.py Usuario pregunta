@@ -1,0 +1,6 @@
+usuario = input("Cual es tu nombre? ")
+
+if usuario == "Jand":
+    print("Hola, Jand")
+else:
+    print("Espero a otra persona")
